@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>AI House Designer</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>🏠 AI House Designer</h1>
+
+<p>Create your dream home automatically</p>
+
+</header>
+
+
+
+<section class="container">
+
+
+<div class="card">
+
+
+<h2>Enter Your Requirements</h2>
+
+
+<label>Plot Length (Feet)</label>
+
+<input id="length" placeholder="40">
+
+
+<label>Plot Width (Feet)</label>
+
+<input id="width" placeholder="30">
+
+
+<label>Number of Floors</label>
+
+<select id="floors">
+
+<option>1 Floor</option>
+<option>2 Floors</option>
+<option>3 Floors</option>
+
+</select>
+
+
+
+<label>BHK Type</label>
+
+<select id="bhk">
+
+<option>1 BHK</option>
+<option>2 BHK</option>
+<option>3 BHK</option>
+<option>4 BHK</option>
+
+</select>
+
+
+
+<label>House Design</label>
+
+<select id="design">
+
+<option>Modern</option>
+<option>Luxury</option>
+<option>Traditional</option>
+
+</select>
+
+
+
+<button onclick="generateHouse()">
+
+Generate House Plan
+
+</button>
+
+
+</div>
+
+
+
+<div class="result">
+
+
+<h2>Your Generated Plan</h2>
+
+
+<pre id="output">
+
+Your design will appear here...
+
+</pre>
+
+
+</div>
+
+
+
+</section>
+
+
+
+<footer>
+
+AI House Designer © 2026
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
